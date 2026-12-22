@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — 30 Orders, 2 Legs, 5 Bots, 1 Hash: Sprint vs Taktik Sealed-Bid Duel Arena</title>
+<link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">BA</div>
+    <div>
+      <h1>BotArena</h1>
+      <p>30 orders · 2 legs · 5 bots · 1 hash — sealed-bid delivery duels</p>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="BotArena screens">
+    <button data-screen="arena" class="tab active">1 Arena</button>
+    <button data-screen="replay" class="tab">2 Replay</button>
+    <button data-screen="leaderboard" class="tab">3 Leaderboard</button>
+    <button data-screen="compare" class="tab">4 Compare</button>
+    <button data-screen="developer" class="tab">5 Developer</button>
+  </nav>
+</header>
+<div id="seed-banner" class="seed-banner" aria-label="Seed and duel log hash"></div>
+<main id="app"></main>
+<footer class="rule-strip">
+  <span><b>Rules:</b> 30 orders/leg · size 1–5 · ceiling 8–28 · cost 3/unit · 24 capacity/bot/leg</span>
+  <span>Valid bid: integer, &gt; cost, ≤ ceiling, capacity enough</span>
+  <span class="tie-badge">TIE → Seat A (left) wins</span>
+  <span>Lowest valid bid wins · no valid bid → nobody · leg 2 = same orders, seats swapped</span>
+</footer>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>
